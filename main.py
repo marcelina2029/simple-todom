@@ -32,6 +32,9 @@ def main():
         #
         # Atualmente o suporte a "urgent" NÃO está implementado.
         args = sys.argv[2:]
+        urgent = "--urgent" in args
+        if urgent:
+            args.remove("--urgent")
         if not args:
             print("Error: missing description")
             return
