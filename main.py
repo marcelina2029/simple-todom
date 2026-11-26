@@ -2,11 +2,13 @@
 import sys
 from todo import TodoManager
 
-WELCOME = "Welcome Welcome Welcome"  
+<<<<<<< HEAD
+WELCOME = "Welcome Welcome Welcome"    
+>>>>>>> feature-urgent
 
 def print_usage():
     print("Usage: python3 main.py [list|add|done|remove] [args...]")
-    print("Commands:")
+    print("Commands :")
     print("  list                 - list all tasks")
     print("  add <description>    - add a new task")
     print("  add --urgent <desc>  - add a new urgent task  # TODO: implementar")
@@ -32,6 +34,9 @@ def main():
         #
         # Atualmente o suporte a "urgent" NÃO está implementado.
         args = sys.argv[2:]
+        urgent = "--urgent" in args
+        if urgent:
+            args.remove("--urgent")
         if not args:
             print("Error: missing description")
             return
