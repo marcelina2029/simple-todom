@@ -23,7 +23,7 @@ class TodoManager:
 
     def list_tasks(self):
         if not self.tasks:
-            print("No tasks.")
+            print("No tasks .")
             return
         for i, t in enumerate(self.tasks, 1):
             status = "done" if t.get("done") else " "

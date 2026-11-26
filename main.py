@@ -6,7 +6,7 @@ WELCOME = "Simple TODO"
 
 def print_usage():
     print("Usage: python3 main.py [list|add|done|remove] [args...]")
-    print("Commands:")
+    print("Commands :")
     print("  list                 - list all tasks")
     print("  add <description>    - add a new task")
     print("  add --urgent <desc>  - add a new urgent task  # TODO: implementar")
